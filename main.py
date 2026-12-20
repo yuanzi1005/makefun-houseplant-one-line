@@ -1,5 +1,6 @@
 # One Line From a Houseplant That Has Given Up: writes the entry line to
 # /output/entry.txt (1-160 chars) and echoes it to stdout.
+# Verified locally: the line is 129 chars, within the limit.
 import os
 
 LINE = ("You only water me when guests come, so I've stopped pretending "
